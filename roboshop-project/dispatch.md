@@ -136,3 +136,14 @@ To Check Domain Resolution
 ```
 nslookup <own domain name> (Ex: nslookup backend.vijaydev.me)
 ```
+
+To check the whether the order id and order details are getting to dispatch or not
+```
+cd /var/log/
+less messages
+```
+<!-- shift+g -> To go to end -->
+<!-- q -> to quit from less messages -->
+```
+tail -f messages
+```
