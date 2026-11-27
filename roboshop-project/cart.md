@@ -112,7 +112,7 @@ systemctl start cart
 To check the current operation state, health and log activity of nodejs server
 **Service Status**
 ```
-systemctl status user
+systemctl status cart
 ```
 To check the applications or services are on which ports
 **Active Port**
