@@ -90,6 +90,8 @@ Once all three layers are deployed, run these checks to confirm total system con
 
 ![3 Tier Architecture](/diagrams/3-tier-architecture.png)
 
+---
+
 # 🌐 Domain & DNS Setup Guide
 
 Follow these steps to connect your custom domain (purchased from any registrar like GoDaddy, Namecheap, etc.) to AWS Route 53 (Hosted Zones):
@@ -413,6 +415,8 @@ ln -s /path/to/original /path/to/link
 ```
 
 -> Creates a symbolic link to the original file/directory.
+
+![Inode & Symlink](/diagrams/inode.png)
 
 ---
 
