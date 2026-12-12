@@ -33,3 +33,5 @@ This script installs Nginx and checks whether the installation command succeeded
 | Error handling | Detect and handle failures |
 
 **Goal:** Automate repetitive server setup and deployment tasks, reduce manual mistakes, and make troubleshooting easier.
+
+
