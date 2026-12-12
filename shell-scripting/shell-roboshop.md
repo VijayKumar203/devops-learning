@@ -621,7 +621,7 @@ Example CPU output:
 
 ### Installation Documentation
 
-Gmail Setup in Linux: [Sending Gmail from Linux](https://github.com/VijayKumar203/shell-scripting/blob/main/concepts/sending-gmail.MD)
+## Gmail Setup in Linux: [Sending Gmail from Linux](https://github.com/VijayKumar203/shell-scripting/blob/main/concepts/sending-gmail.MD)
 
 ### Check Disk Usage
 
