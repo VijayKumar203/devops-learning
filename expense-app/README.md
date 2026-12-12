@@ -32,7 +32,6 @@ The application follows a standard decoupled 3-tier architecture:
 └────────────────────────────────────────────────────────┘
 ```
 ![3 Tier Expense Overview](/diagrams/3-tier-expense.png)
-
 ---
 
 ## 🔐 AWS Infrastructure & Security Groups
@@ -89,7 +88,6 @@ Once all three layers are deployed, run these checks to confirm total system con
     ``` 
 
 ![3 Tier Architecture](/diagrams/3-tier-architecture.png)
-
 ---
 
 # 🌐 Domain & DNS Setup Guide
@@ -316,6 +314,7 @@ Uses:
 - Caching
 - Load balancing
 
+![Reverse Proxy](/diagrams/expense.png)
 ---
 
 # HTTP Methods & Status Codes
@@ -417,7 +416,6 @@ ln -s /path/to/original /path/to/link
 -> Creates a symbolic link to the original file/directory.
 
 ![Inode & Symlink](/diagrams/inode.png)
-
 ---
 
 ## Hard Link
