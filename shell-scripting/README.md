@@ -111,7 +111,7 @@ Other developers can use `git pull` to download and integrate the latest changes
 - `git clone` – Used the first time to download a repository.
 - `git pull` – Used to get and integrate the latest changes from a remote repository.
 
-![Git Workflow](diagrams/git.png)
+![Git Workflow](/diagrams/git.png)
 ---
 
 ### Basic Git Commands
@@ -170,7 +170,7 @@ Examples of shells:
 
 `sh` and `bash` are different shell interpreters, even though some commands are compatible. Use `bash script.sh` to explicitly execute a Bash script.
 
-![Shell Process](diagrams/shell-process.png)
+![Shell Process](/diagrams/shell-process.png)
 ---
 
 ## Variables
@@ -726,5 +726,5 @@ Using AWS CLI, we can manage AWS resources without logging into the AWS Manageme
 - Access AWS services from Linux, Windows, and macOS.
 - Integrate AWS operations into CI/CD pipelines.
 
-![AWS CLI](diagrams/aws-cli.png)
+![AWS CLI](/diagrams/aws-cli.png)
 ---
