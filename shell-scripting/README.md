@@ -718,6 +718,9 @@ AWS CLI (Amazon Web Services Command Line Interface) is an open-source tool that
 
 Using AWS CLI, we can manage AWS resources without logging into the AWS Management Console.
 
+![AWS CLI](/diagrams/aws-cli.png)
+---
+
 #### Benefits of AWS CLI
 
 - Manage AWS services from the command line.
@@ -725,6 +728,3 @@ Using AWS CLI, we can manage AWS resources without logging into the AWS Manageme
 - Create, update, and delete AWS resources.
 - Access AWS services from Linux, Windows, and macOS.
 - Integrate AWS operations into CI/CD pipelines.
-
-![AWS CLI](/diagrams/aws-cli.png)
----
